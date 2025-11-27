@@ -1,0 +1,2 @@
+# code6
+factorial
